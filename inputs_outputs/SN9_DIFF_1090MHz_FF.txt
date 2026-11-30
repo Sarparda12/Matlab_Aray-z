@@ -1,0 +1,148 @@
+Far-field amplitude, Eprincipal: Linear, 
+Gain = None  Max far-field (global) = 1.950  dB, Max far-field (plot) = 1.950  dB
+Normalization: None, Network offset = 0.000  dB
+Hpeak at: -13.00781  deg, Vpeak at: -0.493334  deg
+Plot label centering: On
+Directivity = 1.376  dB
+
+
+CENK-S IFF Anten Dizisi
+
+NSI2000 V4.14.58, Filename:C:\NSI2000\Data\CENK_IFF\5840-7986-0012\SN9\SN9_DIFF_RADOMLU_10dBsource_amfisiz.NSI
+Measurement date/time: 11/28/2026 14:09:46, Filetype: NSI-97/2000
+
+
+MARS PROCESSED FAR FIELD, Min MRE Used = 0.000 m,  Max Modes = 0
+Phase Center at X = 0 m,  Y = 0 m,   Z = -0.267 m
+
+Far-field display setup
+   Azimuth (deg)
+     Span = 180.000  deg, Center = 0.000  deg, #pts = 1801    
+     Start= -90.000  deg, Stop = 90.000  deg, Delta = 0.100  deg
+   Elevation (deg)
+     Span = 180.000  deg, Center = 0.000  deg, #pts = 361    
+     Start= -90.000  deg, Stop = 90.000  deg, Delta = 0.500  deg
+   Plot rotation= 0.000  deg
+   Interpolation: Cubic
+   Coordinate system: Az/El; Polarization: L2 Az/El, Auto Tau: Off
+Far-field transform setup
+   FFT size:  320,  512
+   Beam smear adjust: Off,   Filter Mode: Off, Zoom: Off
+   Probe setup: As-acquired 
+   Probe model: OEWG WR975: 0.75-1.12 GHz
+Selected beam(s) 1 of 2
+Beam    Frequency       Y-axis  Az  Pol-axis
+----    ---------       ------  --  --------
+2       1.0900000  GHz  Y-axis  Az      Single-pol
+
+Near-field setup:
+Data - Preprocessed
+   Truncation: Off
+   Amplitude tapering: Off
+   Network correction: Off
+   Probe/AUT Z-axis: On,K-correction: Off
+   MTIgain: Off, MTIphase: Off
+
+Near-field display setup:
+   Azimuth (deg)
+     Span = 270.000  deg, Center = 0.000  deg, #pts = 61    
+   Y (m)
+     Span = 5.037868  m, Center = 0.000  m, #pts = 39    
+Measured data:
+   Azimuth (deg)
+     Span = 270.000  deg, Center = 0.000  deg, #pts = 61    
+     Start= -135.000  deg, Stop = 135.000  deg, Delta = 4.500  deg
+   Y (Lambda)
+     Span = 5.037868  m, Center = 0.000  m, #pts = 39    
+     Start= -2.518934  m, Stop = 2.518934  m, Delta = 0.132576  m
+   Aut Width/Height: 0.450  m, 1.400  m
+   H/V Max Far-field angles: 90.000  deg, 41.000  deg
+   Measurement radius: 1.950  m
+   MRE: 0.450  m
+   Ref location X,Y,Z: 0.000  m, 0.000  m, -1.000  m
+
+Measurement type: NF Cylindrical AZ-Y
+Scan options: CV Off, CP On, Bi-dir On, V-scan 
+Beamset smear: 0.002865  m
+Probe setup as acquired: 
+   Probe model: OEWG WR975: 0.75-1.12 GHz
+   Probe-1: Lin-0(Ex), Probe-2:None
+
+RF system:
+Integration time: 1.000 mSec
+Scan speed: 0.381  m/sec
+Drift during scan (final - initial)
+Amp/Phase initial =  12.85  dB,  -54.1  deg
+Amp/Phase drift   =  -38.808  dB,  77.98  deg
+
+
+Azimuth(deg)  Elevation(deg)    Amp     Phase    P-pol Data starts on next line:
+  -90.000   -90.000  -300.000     0.000
+  -89.900   -90.000  -300.000     0.000
+  -89.800   -90.000  -300.000     0.000
+  -89.700   -90.000  -300.000     0.000
+  -89.600   -90.000  -300.000     0.000
+  -89.500   -90.000  -300.000     0.000
+  -89.400   -90.000  -300.000     0.000
+  -89.300   -90.000  -300.000     0.000
+  -89.200   -90.000  -300.000     0.000
+  -89.100   -90.000  -300.000     0.000
+  -89.000   -90.000  -300.000     0.000
+  -88.900   -90.000  -300.000     0.000
+  -88.800   -90.000  -300.000     0.000
+  -88.700   -90.000  -300.000     0.000
+  -88.600   -90.000  -300.000     0.000
+  -88.500   -90.000  -300.000     0.000
+  -88.400   -90.000  -300.000     0.000
+  -88.300   -90.000  -300.000     0.000
+  -88.200   -90.000  -300.000     0.000
+  -88.100   -90.000  -300.000     0.000
+  -88.000   -90.000  -300.000     0.000
+  -87.900   -90.000  -300.000     0.000
+  -87.800   -90.000  -300.000     0.000
+  -87.700   -90.000  -300.000     0.000
+  -87.600   -90.000  -300.000     0.000
+  -87.500   -90.000  -300.000     0.000
+  -87.400   -90.000  -300.000     0.000
+  -87.300   -90.000  -300.000     0.000
+  -87.200   -90.000  -300.000     0.000
+  -87.100   -90.000  -300.000     0.000
+  -87.000   -90.000  -300.000     0.000
+  -86.900   -90.000  -300.000     0.000
+  -86.800   -90.000  -300.000     0.000
+  -86.700   -90.000  -300.000     0.000
+  -86.600   -90.000  -300.000     0.000
+  -86.500   -90.000  -300.000     0.000
+  -86.400   -90.000  -300.000     0.000
+  -86.300   -90.000  -300.000     0.000
+  -86.200   -90.000  -300.000     0.000
+  -86.100   -90.000  -300.000     0.000
+  -86.000   -90.000  -300.000     0.000
+  -85.900   -90.000  -300.000     0.000
+  -85.800   -90.000  -300.000     0.000
+  -85.700   -90.000  -300.000     0.000
+  -85.600   -90.000  -300.000     0.000
+  -85.500   -90.000  -300.000     0.000
+  -85.400   -90.000  -300.000     0.000
+  -85.300   -90.000  -300.000     0.000
+  -85.200   -90.000  -300.000     0.000
+  -85.100   -90.000  -300.000     0.000
+  -85.000   -90.000  -300.000     0.000
+  -84.900   -90.000  -300.000     0.000
+  -84.800   -90.000  -300.000     0.000
+  -84.700   -90.000  -300.000     0.000
+  -84.600   -90.000  -300.000     0.000
+  -84.500   -90.000  -300.000     0.000
+  -84.400   -90.000  -300.000     0.000
+  -84.300   -90.000  -300.000     0.000
+  -84.200   -90.000  -300.000     0.000
+  -84.100   -90.000  -300.000     0.000
+  -84.000   -90.000  -300.000     0.000
+  -83.900   -90.000  -300.000     0.000
+  -83.800   -90.000  -300.000     0.000
+  -83.700   -90.000  -300.000     0.000
+  -83.600   -90.000  -300.000     0.000
+  -83.500   -90.000  -300.000     0.000
+  -83.400   -90.000  -300.000     0.000
+  -83.300   -90.000  -300.000     0.000
+  -83.200   -90.000  -300.000     0.000
